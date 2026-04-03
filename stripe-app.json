@@ -1,0 +1,436 @@
+{
+  "id": "com.example.apideck",
+  "version": "0.0.5",
+  "name": "Apideck",
+  "icon": "",
+  "permissions": [
+    {
+      "permission": "balance_read",
+      "purpose": "Grants access to Balances"
+    },
+    {
+      "permission": "balance_transaction_source_read",
+      "purpose": "Grants access to expand the source attribute when retrieving Balance Transactions"
+    },
+    {
+      "permission": "charge_read",
+      "purpose": "Grants access to read Charges (includes refund information)"
+    },
+    {
+      "permission": "charge_write",
+      "purpose": "Grants access to write Charges and process refunds"
+    },
+    {
+      "permission": "confirmation_token_client_write",
+      "purpose": "Grants write access to Confirmation Tokens from the client"
+    },
+    {
+      "permission": "confirmation_token_read",
+      "purpose": "Grants read access to Confirmation Tokens"
+    },
+    {
+      "permission": "customer_read",
+      "purpose": "Grants access to read Customers"
+    },
+    {
+      "permission": "customer_write",
+      "purpose": "Grants access to write Customers"
+    },
+    {
+      "permission": "dispute_read",
+      "purpose": "Grants access to read Disputes"
+    },
+    {
+      "permission": "dispute_write",
+      "purpose": "Grants access to write Disputes"
+    },
+    {
+      "permission": "elements_write",
+      "purpose": "Grants access to Stripe.js Elements"
+    },
+    {
+      "permission": "event_read",
+      "purpose": "Grants access to Events"
+    },
+    {
+      "permission": "file_read",
+      "purpose": "Grants access to read Files"
+    },
+    {
+      "permission": "file_write",
+      "purpose": "Grants access to write Files"
+    },
+    {
+      "permission": "mandate_read",
+      "purpose": "Grants access to read Mandates"
+    },
+    {
+      "permission": "mandate_write",
+      "purpose": "Grants access to write Mandates"
+    },
+    {
+      "permission": "payment_intent_read",
+      "purpose": "Grants access to read Payment Intents"
+    },
+    {
+      "permission": "payment_intent_write",
+      "purpose": "Grants access to write Payment Intents"
+    },
+    {
+      "permission": "payment_links_read",
+      "purpose": "Grants access to read Payment Links"
+    },
+    {
+      "permission": "payment_links_write",
+      "purpose": "Grants access to write Payment Links"
+    },
+    {
+      "permission": "payment_method_read",
+      "purpose": "Grants access to read Payment Methods"
+    },
+    {
+      "permission": "payment_method_write",
+      "purpose": "Grants access to write Payment Methods"
+    },
+    {
+      "permission": "payment_method_domain_read",
+      "purpose": "Grants access to read Payment Method Domains"
+    },
+    {
+      "permission": "payment_method_domain_write",
+      "purpose": "Grants access to write Payment Method Domains"
+    },
+    {
+      "permission": "payout_read",
+      "purpose": "Grants access to read Payouts"
+    },
+    {
+      "permission": "payout_write",
+      "purpose": "Grants access to write Payouts"
+    },
+    {
+      "permission": "product_read",
+      "purpose": "Grants access to read Products"
+    },
+    {
+      "permission": "product_write",
+      "purpose": "Grants access to write Products"
+    },
+    {
+      "permission": "setup_intent_read",
+      "purpose": "Grants access to read Setup Intents"
+    },
+    {
+      "permission": "setup_intent_write",
+      "purpose": "Grants access to write Setup Intents"
+    },
+    {
+      "permission": "shipping_rate_read",
+      "purpose": "Grants access to read Shipping Rates"
+    },
+    {
+      "permission": "shipping_rate_write",
+      "purpose": "Grants access to write Shipping Rates"
+    },
+    {
+      "permission": "source_read",
+      "purpose": "Grants access to read Sources"
+    },
+    {
+      "permission": "source_write",
+      "purpose": "Grants access to write Sources"
+    },
+    {
+      "permission": "token_read",
+      "purpose": "Grants access to read Tokens"
+    },
+    {
+      "permission": "token_write",
+      "purpose": "Grants access to write Tokens"
+    },
+    {
+      "permission": "checkout_session_read",
+      "purpose": "Grants access to read Checkout Sessions"
+    },
+    {
+      "permission": "checkout_session_write",
+      "purpose": "Grants access to write Checkout Sessions"
+    },
+    {
+      "permission": "billing_clock_read",
+      "purpose": "Grants access to read test clocks"
+    },
+    {
+      "permission": "billing_clock_write",
+      "purpose": "Grants access to write test clocks"
+    },
+    {
+      "permission": "billing_meter_read",
+      "purpose": "Grants access to read Meters"
+    },
+    {
+      "permission": "billing_meter_write",
+      "purpose": "Grants access to write Meters"
+    },
+    {
+      "permission": "billing_meter_event_read",
+      "purpose": "Grants access to read meter events"
+    },
+    {
+      "permission": "billing_meter_event_write",
+      "purpose": "Grants access to write meter events"
+    },
+    {
+      "permission": "coupon_read",
+      "purpose": "Grants access to read Coupons"
+    },
+    {
+      "permission": "coupon_write",
+      "purpose": "Grants access to write Coupons"
+    },
+    {
+      "permission": "credit_note_read",
+      "purpose": "Grants access to read Credit Notes"
+    },
+    {
+      "permission": "credit_note_write",
+      "purpose": "Grants access to write Credit Notes"
+    },
+    {
+      "permission": "customer_portal_read",
+      "purpose": "Grants access to read customer portal"
+    },
+    {
+      "permission": "customer_portal_write",
+      "purpose": "Grants access to write customer portal"
+    },
+    {
+      "permission": "entitlement_read",
+      "purpose": "Grants access to read Entitlements"
+    },
+    {
+      "permission": "invoice_read",
+      "purpose": "Grants access to read Invoices"
+    },
+    {
+      "permission": "invoice_write",
+      "purpose": "Grants access to write Invoices"
+    },
+    {
+      "permission": "plan_read",
+      "purpose": "Grants access to read Plans, Prices, and Products"
+    },
+    {
+      "permission": "plan_write",
+      "purpose": "Grants access to write Plans, Prices, and Products"
+    },
+    {
+      "permission": "promotion_code_read",
+      "purpose": "Grants access to read Promotion Codes"
+    },
+    {
+      "permission": "promotion_code_write",
+      "purpose": "Grants access to write Promotion Codes"
+    },
+    {
+      "permission": "quote_read",
+      "purpose": "Grants access to read Quotes"
+    },
+    {
+      "permission": "quote_write",
+      "purpose": "Grants access to write Quotes"
+    },
+    {
+      "permission": "subscription_read",
+      "purpose": "Grants access to read Subscriptions"
+    },
+    {
+      "permission": "subscription_write",
+      "purpose": "Grants access to write Subscriptions"
+    },
+    {
+      "permission": "tax_rate_read",
+      "purpose": "Grants access to read Tax Rates"
+    },
+    {
+      "permission": "tax_rate_write",
+      "purpose": "Grants access to write Tax Rates"
+    },
+    {
+      "permission": "usage_record_read",
+      "purpose": "Grants access to read Usage Records"
+    },
+    {
+      "permission": "usage_record_write",
+      "purpose": "Grants access to write Usage Records"
+    },
+    {
+      "permission": "report_runs_and_report_types_read",
+      "purpose": "Grants read access to Report Types and allows creation of Report Runs"
+    },
+    {
+      "permission": "connected_account_read",
+      "purpose": "Grants access to read Accounts"
+    },
+    {
+      "permission": "account_link_write",
+      "purpose": "Grants access to Account Links"
+    },
+    {
+      "permission": "application_fee_read",
+      "purpose": "Grants access to read Application Fees"
+    },
+    {
+      "permission": "application_fee_write",
+      "purpose": "Grants access to write Application Fees"
+    },
+    {
+      "permission": "edit_link_write",
+      "purpose": "Grants access to Login Links"
+    },
+    {
+      "permission": "top_up_read",
+      "purpose": "Grants access to read Top-ups"
+    },
+    {
+      "permission": "top_up_write",
+      "purpose": "Grants access to write Top-ups"
+    },
+    {
+      "permission": "transfer_read",
+      "purpose": "Grants access to read Transfers"
+    },
+    {
+      "permission": "transfer_write",
+      "purpose": "Grants access to write Transfers"
+    },
+    {
+      "permission": "issuing_authorization_read",
+      "purpose": "Grants access to read Issuing Authorizations"
+    },
+    {
+      "permission": "issuing_authorization_write",
+      "purpose": "Grants access to write Issuing Authorizations"
+    },
+    {
+      "permission": "issuing_card_read",
+      "purpose": "Grants access to read Issuing Cards"
+    },
+    {
+      "permission": "issuing_card_write",
+      "purpose": "Grants access to write Issuing Cards"
+    },
+    {
+      "permission": "issuing_cardholder_read",
+      "purpose": "Grants access to read Issuing Cardholders"
+    },
+    {
+      "permission": "issuing_cardholder_write",
+      "purpose": "Grants access to write Issuing Cardholders"
+    },
+    {
+      "permission": "issuing_dispute_read",
+      "purpose": "Grants access to read Issuing Disputes"
+    },
+    {
+      "permission": "issuing_dispute_write",
+      "purpose": "Grants access to write Issuing Disputes"
+    },
+    {
+      "permission": "issuing_transaction_read",
+      "purpose": "Grants access to read Issuing Transactions"
+    },
+    {
+      "permission": "issuing_transaction_write",
+      "purpose": "Grants access to write Issuing Transactions"
+    },
+    {
+      "permission": "terminal_configuration_read",
+      "purpose": "Grants access to read Terminal Configurations"
+    },
+    {
+      "permission": "terminal_configuration_write",
+      "purpose": "Grants access to write Terminal Configurations"
+    },
+    {
+      "permission": "terminal_connection_token_write",
+      "purpose": "Grants access to Terminal Connection Tokens"
+    },
+    {
+      "permission": "terminal_location_read",
+      "purpose": "Grants access to read Terminal Locations"
+    },
+    {
+      "permission": "terminal_location_write",
+      "purpose": "Grants access to write Terminal Locations"
+    },
+    {
+      "permission": "terminal_reader_read",
+      "purpose": "Grants access to read Terminal Readers"
+    },
+    {
+      "permission": "terminal_reader_write",
+      "purpose": "Grants access to write Terminal Readers"
+    },
+    {
+      "permission": "tax_settings_read",
+      "purpose": "Grants access to read Tax Settings"
+    },
+    {
+      "permission": "tax_settings_write",
+      "purpose": "Grants access to write Tax Settings"
+    },
+    {
+      "permission": "tax_calculations_and_transactions_read",
+      "purpose": "Grants access to read Tax Calculations and Transactions"
+    },
+    {
+      "permission": "tax_calculations_and_transactions_write",
+      "purpose": "Grants access to write Tax Calculations and Transactions"
+    },
+    {
+      "permission": "review_read",
+      "purpose": "Grants access to read Reviews"
+    },
+    {
+      "permission": "review_write",
+      "purpose": "Grants access to write Reviews"
+    },
+    {
+      "permission": "secret_write",
+      "purpose": "Grants access to Secrets"
+    },
+    {
+      "permission": "user_email_read",
+      "purpose": "Grants access to user emails"
+    },
+    {
+      "permission": "webhook_read",
+      "purpose": "Grants access to read Webhook Endpoints"
+    },
+    {
+      "permission": "order_read",
+      "purpose": "Grants access to read Orders"
+    },
+    {
+      "permission": "order_write",
+      "purpose": "Grants access to write Orders"
+    },
+    {
+      "permission": "sku_read",
+      "purpose": "Grants access to read SKUs"
+    },
+    {
+      "permission": "sku_write",
+      "purpose": "Grants access to write SKUs"
+    }
+  ],
+  "connect_permissions": null,
+  "allowed_redirect_uris": [
+    "https://unify.apideck.com/vault/callback",
+    "https://localhost:3050/vault/callback"
+  ],
+  "stripe_api_access_type": "oauth",
+  "distribution_type": "public",
+  "sandbox_install_compatible": true
+}
