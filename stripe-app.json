@@ -2,7 +2,7 @@
   "id": "com.example.apideck",
   "version": "0.0.5",
   "name": "Apideck",
-  "icon": "",
+  "icon": "./src/views/apideck_icon.png",
   "permissions": [
     {
       "permission": "balance_read",
